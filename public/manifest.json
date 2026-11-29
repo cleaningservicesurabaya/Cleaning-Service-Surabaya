@@ -1,0 +1,53 @@
+{
+  "name": "Cleaning Service Surabaya - Kebersihan & Pest Control",
+  "short_name": "CleanSBY",
+  "description": "Jasa Cleaning Service & Pest Control Surabaya (Jl. Karanggayam 1 No.54). Paket mulai Rp 150rb/3 Jam sudah termasuk Pest Control Rayap, Kecoa, Tikus & Cuci Sofa.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F766E",
+  "lang": "id-ID",
+  "categories": ["lifestyle", "utilities", "business"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lihat Daftar Harga Paket",
+      "short_name": "Harga Paket",
+      "url": "/#paket",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Hubungi WhatsApp Admin",
+      "short_name": "Kontak WA",
+      "url": "/#kontak",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
